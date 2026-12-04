@@ -4,6 +4,12 @@
 
 ⚠️ **Experimental: do not use in production. This technique doesn't work.** ⚠️
 
+> **This repo is no longer maintained.** ScrambleGate now lives on as one of several detectors in
+> [prompt-injection-testing](https://github.com/EdwardAThomson/prompt-injection-testing), under
+> [`detectors/scramblegate/`](https://github.com/EdwardAThomson/prompt-injection-testing/tree/master/detectors/scramblegate),
+> where it can be compared side by side with LLM-judge, regex, BERT and weak-model detectors.
+> Run it there with `python cli.py --input prompts.txt --out ./results --detectors scramblegate`. New work goes in that repo; this one is kept for reference.
+
 ## Overview
 The intention was a tool that acts as a **stochastic pre-execution gate**: before a prompt is sent to the main model, ScrambleGate randomly samples and scrambles parts of the input, then sends them to an LLM for safety classification.
 
